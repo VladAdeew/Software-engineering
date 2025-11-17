@@ -102,7 +102,7 @@ if __name__ == '__main__':
 ``` Python
 def fib(n):
     a, b = 1, 1
-    for item in range(n):
+    for i in range(n):
         yield a
         a, b = b, a+b
 
@@ -130,7 +130,7 @@ with open("fib.txt", "w") as f:
         f.write("\n")
 ```
 ### Результат
-<img width="632" height="722" alt="image" src="https://github.com/user-attachments/assets/ed66918d-05dc-4e51-9d37-8423d536d7dd" />
+<img width="1358" height="1001" alt="image" src="https://github.com/user-attachments/assets/9b62eaef-89c2-4f05-a89c-b1e4d17a7505" />
 
 ### Вывод
 Генераторы очень упрощают и ускоряют работу с большим объемом данных
